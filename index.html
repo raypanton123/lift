@@ -421,6 +421,8 @@ nav button.on{background:linear-gradient(160deg,var(--lime),#86d41a);color:#0a0d
       </p>
     </div>
 
+    <div class="card"><div class="hh"><h2>Glasses</h2></div><div id="synccard"></div></div>
+
     <div class="row" style="justify-content:flex-end">
       <button id="import">Import</button>
       <input type="file" id="importfile" accept=".json,application/json" style="display:none">
@@ -1664,5 +1666,6 @@ if('serviceWorker' in navigator){
 }
 if(navigator.storage && navigator.storage.persist) navigator.storage.persist();
 </script>
+<script src="sync.js"></script>
 </body>
 </html>
